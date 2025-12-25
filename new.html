@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tech Consultancy | Freelancing & Developer Opportunities</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        body {
+            padding-top: 70px;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .dark-mode {
+            background: #0f172a;
+            color: #f8fafc;
+        }
+
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 999;
+            font-size: 28px;
+            padding: 14px 18px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ===== STICKY NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">TechConsultancy</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="#developer">Developers</a></li>
+                <li class="nav-item"><a class="nav-link" href="#project">Projects</a></li>
+            </ul>
+
+            <button onclick="toggleTheme()" class="btn btn-outline-light ms-3">🌙</button>
+        </div>
+    </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="hero" class="text-center py-5 bg-primary text-light" data-aos="fade-up">
+    <div class="container">
+        <h1 class="fw-bold display-5">
+            Building Real-World Software Solutions<br>
+            While Creating Paid Opportunities for Developers
+        </h1>
+        <p class="lead mt-3">
+            We deliver high-quality freelancing projects for global clients
+            and provide paid, real project experience to students and professionals.
+        </p>
+        <a href="#project" class="btn btn-light btn-lg m-2">Get Your Project Built</a>
+        <a href="#developer" class="btn btn-outline-light btn-lg m-2">Join as Developer</a>
+    </div>
+</section>
+
+<!-- ===== AUDIENCE ===== -->
+<section class="py-5" data-aos="fade-right">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-6">
+                <h3>For Clients</h3>
+                <p>Reliable software solutions with skilled developers and mentor supervision.</p>
+            </div>
+            <div class="col-md-6">
+                <h3>For Developers & Students</h3>
+                <p>Paid projects, real-world experience, mentorship, and portfolio building.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services" class="py-5 bg-light" data-aos="fade-left">
+    <div class="container">
+        <h2 class="text-center mb-4">Our Services</h2>
+        <div class="row text-center">
+            <div class="col-md-4">Web Development</div>
+            <div class="col-md-4">Mobile App Development</div>
+            <div class="col-md-4">AI & Machine Learning</div>
+            <div class="col-md-4 mt-3">Automation & APIs</div>
+            <div class="col-md-4 mt-3">Cloud & Databases</div>
+            <div class="col-md-4 mt-3">Maintenance & Support</div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== DEVELOPER FORM ===== -->
+<section id="developer" class="py-5" data-aos="zoom-in">
+    <div class="container">
+        <h2 class="text-center mb-4">Join as Developer</h2>
+
+        <form class="row g-3">
+            <div class="col-md-6">
+                <input class="form-control" placeholder="Full Name" required>
+            </div>
+            <div class="col-md-6">
+                <input class="form-control" type="email" placeholder="Email" required>
+            </div>
+            <div class="col-md-6">
+                <select class="form-select">
+                    <option>Experience Level</option>
+                    <option>Student</option>
+                    <option>Fresher</option>
+                    <option>Experienced</option>
+                </select>
+            </div>
+            <div class="col-md-6">
+                <input class="form-control" placeholder="Primary Skills">
+            </div>
+            <div class="col-12">
+                <textarea class="form-control" rows="4" placeholder="Tell us about yourself"></textarea>
+            </div>
+            <div class="col-12 text-center">
+                <button class="btn btn-primary btn-lg">Apply Now</button>
+            </div>
+        </form>
+    </div>
+</section>
+
+<!-- ===== PROJECT FORM ===== -->
+<section id="project" class="py-5 bg-light" data-aos="zoom-in">
+    <div class="container">
+        <h2 class="text-center mb-4">Submit Your Project</h2>
+
+        <form class="row g-3">
+            <div class="col-md-6">
+                <input class="form-control" placeholder="Your Name">
+            </div>
+            <div class="col-md-6">
+                <input class="form-control" type="email" placeholder="Email">
+            </div>
+            <div class="col-md-6">
+                <input class="form-control" placeholder="Project Title">
+            </div>
+            <div class="col-md-6">
+                <select class="form-select">
+                    <option>Project Type</option>
+                    <option>Website</option>
+                    <option>Mobile App</option>
+                    <option>AI / ML</option>
+                    <option>Other</option>
+                </select>
+            </div>
+            <div class="col-12">
+                <textarea class="form-control" rows="4" placeholder="Project Description"></textarea>
+            </div>
+            <div class="col-12 text-center">
+                <button class="btn btn-success btn-lg">Submit Project</button>
+            </div>
+        </form>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-dark text-light text-center py-3">
+    <p class="mb-0">© 2025 TechConsultancy. All Rights Reserved.</p>
+</footer>
+
+<!-- ===== WHATSAPP BUTTON ===== -->
+<a href="https://wa.me/917851888108" target="_blank"
+   class="btn btn-success whatsapp-btn">
+   💬
+</a>
+
+<!-- ===== SCRIPTS ===== -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+    AOS.init();
+
+    function toggleTheme() {
+        document.body.classList.toggle("dark-mode");
+    }
+</script>
+
+</body>
+</html>
